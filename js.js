@@ -1,3 +1,3 @@
 function sayHello() {
-  alert("Hello from ME!");
+  alert("Hello EVERYNYAN!");
 }
